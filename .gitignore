@@ -16,4 +16,5 @@ venv/
 
 # Fichiers système
 .DS_Store
-Thumbs.db
+Thumbs.db.terraform/
+*.tfstate*
