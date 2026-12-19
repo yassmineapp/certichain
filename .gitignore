@@ -19,3 +19,5 @@ venv/
 Thumbs.db.terraform/
 *.tfstate*
 .env
+docker login*
+terraform/.terraform/
